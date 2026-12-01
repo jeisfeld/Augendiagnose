@@ -78,6 +78,7 @@
         <item>1.4.11</item>
         <item>1.4.12</item>
         <item>1.4.13</item>
+        <item>1.4.14</item>
     </string-array>
     <string-array name="releasenotes_version_notes">
         <item>Initial version, based on Eye Diagnosis app, with largely improved camera flow.</item>
@@ -143,6 +144,7 @@
         <item>Updated for Android 15</item>
         <item>Updated for Android 16</item>
         <item>Updated for Android 17</item>
+        <item>Bugfixes</item>
         <item>Bugfixes</item>
     </string-array>
 
