@@ -8,6 +8,7 @@ android {
         applicationId "de.jeisfeld.miniris"
         minSdk 23
         targetSdk 37
+        testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
         compileOptions {
             sourceCompatibility JavaVersion.VERSION_11
             targetCompatibility JavaVersion.VERSION_11
@@ -26,11 +27,18 @@ android {
         targetCompatibility = 1.11
     }
     namespace 'de.jeisfeld.miniris'
+    sourceSets {
+        androidTest.java.srcDir '../augendiagnose/src/authorizationTest/java'
+    }
 }
 
 dependencies {
     implementation project(':augendiagnoseLib')
     implementation 'androidx.annotation:annotation:1.11.0'
     implementation 'androidx.fragment:fragment:1.9.1'
+    androidTestImplementation 'androidx.test:core:1.7.0'
+    androidTestImplementation 'androidx.test:runner:1.7.0'
+    androidTestImplementation 'com.android.billingclient:billing:9.1.0'
+    androidTestImplementation 'junit:junit:4.13.2'
     implementation(platform("org.jetbrains.kotlin:kotlin-bom:1.8.0"))
 }

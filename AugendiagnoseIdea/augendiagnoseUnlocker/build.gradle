@@ -14,7 +14,13 @@ android {
         }
     }
 
+    def unlockerTestKey = providers.gradleProperty('unlockerTestKey')
     buildTypes {
+        debug {
+            if (unlockerTestKey.isPresent()) {
+                resValue 'string', 'private_unlock_key', unlockerTestKey.get()
+            }
+        }
         release {
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.txt'
