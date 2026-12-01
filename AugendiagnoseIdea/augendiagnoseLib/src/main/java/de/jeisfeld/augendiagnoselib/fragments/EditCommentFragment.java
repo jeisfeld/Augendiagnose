@@ -4,6 +4,7 @@ import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.view.Window;
 import android.view.WindowManager;
 import android.widget.Button;
 import android.widget.EditText;
@@ -75,8 +76,10 @@ public class EditCommentFragment extends Fragment {
 			@Override
 			public void onFocusChange(final View v, final boolean hasFocus) {
 				if (hasFocus) {
-					getActivity().getWindow().setSoftInputMode(
-							WindowManager.LayoutParams.SOFT_INPUT_STATE_ALWAYS_VISIBLE);
+					Window window = requireActivity().getWindow();
+					int mode = window.getAttributes().softInputMode;
+					window.setSoftInputMode((mode & ~WindowManager.LayoutParams.SOFT_INPUT_MASK_STATE)
+							| WindowManager.LayoutParams.SOFT_INPUT_STATE_ALWAYS_VISIBLE);
 				}
 			}
 		});

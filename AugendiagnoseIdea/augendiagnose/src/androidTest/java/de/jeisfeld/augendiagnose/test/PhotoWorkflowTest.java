@@ -1,5 +1,6 @@
 package de.jeisfeld.augendiagnose.test;
 
+import android.app.Activity;
 import android.content.ContextWrapper;
 import android.content.Intent;
 import android.graphics.Bitmap;
@@ -7,10 +8,13 @@ import android.graphics.BitmapFactory;
 import android.graphics.Color;
 import android.graphics.Matrix;
 import android.graphics.drawable.BitmapDrawable;
+import android.os.Build;
 import android.os.SystemClock;
 import android.view.InputDevice;
 import android.view.MotionEvent;
 import android.view.View;
+import android.view.ViewGroup;
+import android.view.WindowInsets;
 import android.widget.EditText;
 import android.widget.SeekBar;
 
@@ -53,7 +57,6 @@ public class PhotoWorkflowTest extends DeviceTest {
 
     @Before
     public void preparePhotos() {
-        requirePhotoFolderGrant();
         root = new File(context.getCacheDir(), "workflow-" + UUID.randomUUID());
         input = new File(root, "input");
         library = new File(root, "library");
@@ -78,6 +81,7 @@ public class PhotoWorkflowTest extends DeviceTest {
 
     @Test
     public void organizesAndSwapsEyeSides() throws Exception {
+        requirePhotoFolderGrant();
         File first = SyntheticEye.write(input, "first.jpg", true);
         File second = SyntheticEye.write(input, "second.jpg", false);
         assertTrue(first.setLastModified(CAPTURE_DAY.getTime()));
@@ -154,6 +158,7 @@ public class PhotoWorkflowTest extends DeviceTest {
 
         try (ActivityScenario<DisplayOneActivity> scenario = ActivityScenario.launch(intent.get())) {
             awaitImage(scenario);
+            assertViewerFillsWindow(scenario);
             scenario.onActivity(activity -> click(activity.findViewById(R.id.buttonGuidedTopoSetup)));
             instrumentation.waitForIdleSync();
             scenario.onActivity(activity -> {
@@ -197,6 +202,7 @@ public class PhotoWorkflowTest extends DeviceTest {
                 comment.setText("Synthetic eye, edited");
                 click(editor.findViewById(R.id.buttonOk));
             });
+            assertViewerFillsWindow(scenario);
 
             JpegMetadata saved = readSaved(photo);
             assertTrue(saved.hasOverlayPosition());
@@ -231,6 +237,7 @@ public class PhotoWorkflowTest extends DeviceTest {
                         && isLoaded(comparisonImage(activity.findViewById(R.id.fragment_image2)))));
                 return ready.get();
             });
+            assertViewerFillsWindow(scenario);
             scenario.onActivity(activity -> {
                 OverlayPinchImageView first = comparisonImage(activity.findViewById(R.id.fragment_image1));
                 OverlayPinchImageView second = comparisonImage(activity.findViewById(R.id.fragment_image2));
@@ -241,6 +248,32 @@ public class PhotoWorkflowTest extends DeviceTest {
                 assertEquals(secondMatrix, second.getImageMatrix());
             });
         }
+    }
+
+    private static void assertViewerFillsWindow(ActivityScenario<? extends Activity> scenario) throws Exception {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.R) {
+            return;
+        }
+
+        AtomicBoolean barsHidden = new AtomicBoolean();
+        await("immersive mode", () -> {
+            scenario.onActivity(activity -> {
+                WindowInsets insets = activity.getWindow().getDecorView().getRootWindowInsets();
+                barsHidden.set(insets != null && !insets.isVisible(WindowInsets.Type.statusBars())
+                        && !insets.isVisible(WindowInsets.Type.navigationBars())
+                        && !insets.isVisible(WindowInsets.Type.ime()));
+            });
+            return barsHidden.get();
+        });
+        scenario.onActivity(activity -> {
+            ViewGroup content = activity.findViewById(android.R.id.content);
+            View viewer = content.getChildAt(0);
+            int[] location = new int[2];
+            viewer.getLocationInWindow(location);
+            int windowHeight = activity.getWindowManager().getCurrentWindowMetrics().getBounds().height();
+            assertEquals("The viewer reaches the bottom of the window", windowHeight, location[1] + viewer.getHeight());
+            assertEquals("No bottom padding with the keyboard hidden", 0, viewer.getPaddingBottom());
+        });
     }
 
     private static OverlayPinchImageView comparisonImage(View fragment) {
