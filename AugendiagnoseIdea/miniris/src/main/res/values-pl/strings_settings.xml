@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="pref_title_eye_sequence_choice">Zacznij od lewego oka</string>
+    <string name="menu_subject_contact_developer">Pytanie dotyczące aplikacji Miniris</string>
+
+</resources>

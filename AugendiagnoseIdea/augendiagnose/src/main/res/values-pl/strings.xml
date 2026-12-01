@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Diagnostyka oka</string>
+    <string name="button_open_eyefi_app">Otwórz aplikację Eye-Fi</string>
+    <string name="button_display_pictures">Wyświetl zdjęcia</string>
+    <string name="button_organize_new_photos">Uporządkuj nowe zdjęcia</string>
+    <string name="button_take_pictures">Zrób zdjęcia</string>
+
+</resources>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+
+    <string name="app_name">Diagnostyka oka</string>
+    <string name="title_activity_display_two">Porównaj zdjęcia</string>
+    <string name="title_activity_display_one">Wyświetl zdjęcie</string>
+    <string name="title_activity_list_folders_for_display">Wybierz osobę</string>
+    <string name="title_activity_list_folders_for_display_second">Wybierz osobę do drugiego zdjęcia</string>
+    <string name="title_activity_organize_new_photos">Uporządkuj nowe zdjęcia</string>
+    <string name="title_activity_list_pictures_for_name">Wybierz zdjęcia</string>
+    <string name="title_activity_list_pictures_for_second_name">Wybierz drugie zdjęcie</string>
+    <string name="title_activity_select_two_pictures">Wybierz dwa zdjęcia</string>
+    <string name="title_settings">Ustawienia</string>
+    <string name="title_camera">Aparat</string>
+    <string name="title_purchase">Zakup</string>
+    <string name="title_rating">Ocena</string>
+    <string name="title_help">Pomoc</string>
+    <string name="section_select_photos">Wybierz zdjęcia</string>
+    <string name="section_select_name">Wybierz osobę</string>
+    <string name="section_select_date">Wybierz datę</string>
+    <string name="text_brightness">Jasność</string>
+    <string name="text_contrast">Kontrast</string>
+    <string name="text_saturation">Nasycenie</string>
+    <string name="text_color_temperature">Temperatura barwowa</string>
+    <string name="button_ok">OK</string>
+    <string name="button_cancel">Anuluj</string>
+    <string name="button_clear">Wyczyść</string>
+    <string name="button_select">Wybierz</string>
+    <string name="button_switch">Zamień</string>
+    <string name="button_delete">Usuń</string>
+    <string name="button_remove">Usuń</string>
+    <string name="button_move">Przenieś</string>
+    <string name="button_continue">Kontynuuj</string>
+    <string name="button_preview">Podgląd</string>
+    <string name="button_other_pictures">Inne zdjęcia</string>
+    <string name="button_import_from_gallery">Importuj zdjęcie z galerii</string>
+    <string name="button_import">Importuj</string>
+    <string name="button_camera">Aparat</string>
+    <string name="button_zoom">zoom</string>
+    <string name="button_overwrite">Zastąp</string>
+    <string name="button_dont_show">Nie pokazuj ponownie</string>
+    <string name="button_show_later">Pokaż ponownie</string>
+    <string name="button_rate">Oceń aplikację</string>
+    <string name="button_external_flash">Zewnętrzna lampa błyskowa</string>
+    <string name="button_saf_migrate_now">Przyznaj dostęp teraz</string>
+    <string name="button_saf_postpone">Odłóż na później</string>
+    <string name="button_saf_postpone_upgrade">Odłóż do aktualizacji Androida</string>
+    <string name="button_saf_postpone_restart">Zapytaj ponownie</string>
+    <string name="content_description_right_eye">Prawe oko</string>
+    <string name="content_description_left_eye">Lewe oko</string>
+    <string name="text_initializing">Uruchamianie…</string>
+    <string name="display_right_left">P-L</string>
+    <!-- Keep the filename suffixes already used by the Polish language setting. -->
+    <string name="file_infix_right">right</string>
+    <string name="file_infix_left">left</string>
+    <string name="suffix_title_right">Prawe oko</string>
+    <string name="suffix_title_left">Lewe oko</string>
+    <string name="hint_search_name">[Szukaj osoby]</string>
+    <string name="hint_insert_name">[Wpisz nazwę osoby]</string>
+    <string name="hint_edit_comment">[Wpisz komentarz do zdjęcia]</string>
+    <string name="color_picker_title">Wybierz kolor nakładki</string>
+    <string name="color_picker_default_title">Wybierz kolor</string>
+    <string name="color_swatch_description">Kolor <xliff:g id="color_index" example="14">%1$d</xliff:g></string>
+    <string name="color_swatch_description_selected">Wybrano kolor <xliff:g id="color_index" example="14">%1$d</xliff:g></string>
+    <string name="googlebilling_onetime_title">Pakiet Premium (%1$s)</string>
+    <string name="googlebilling_subscription_title">Pakiet miesięczny (%1$s)</string>
+    <string name="googlebilling_onetime_title_purchased">Pakiet Premium (kupiony)</string>
+    <string name="googlebilling_subscription_title_purchased">Pakiet miesięczny (aktywny)</string>
+    <string name="googlebilling_onetime_title_pending">Pakiet Premium (oczekuje na płatność)</string>
+    <string name="googlebilling_subscription_title_pending">Pakiet miesięczny (oczekuje na płatność)</string>
+    <string name="googlebilling_onetime_text">Nieograniczony dostęp do aplikacji za jednorazową opłatą %1$s.</string>
+    <string name="googlebilling_subscription_text">Dostęp do wszystkich funkcji aplikacji przez miesiąc. Subskrypcja kosztuje %1$s miesięcznie, odnawia się co miesiąc i można ją anulować w dowolnym momencie w Google Play.</string>
+
+</resources>

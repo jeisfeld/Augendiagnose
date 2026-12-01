@@ -79,7 +79,7 @@
         <item>Espagnol</item>
         <item>Portugais</item>
         <item>Français</item>
-        <item>Anglais/Polonais</item>
+        <item>Polonais</item>
     </string-array>
     <string-array name="pref_list_titles_camera_api_version">
         <item>Android 4</item>

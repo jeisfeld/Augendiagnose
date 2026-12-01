@@ -119,7 +119,7 @@
         <item>Español</item>
         <item>Português</item>
         <item>Français</item>
-        <item>English/Polski</item>
+        <item>Polski</item>
     </string-array>
     <string-array name="pref_list_values_language" translatable="false">
         <item>0</item>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="overlay_names">
+        <item>Mapa sektorowa</item>
+        <item>Łączona mapa tekstowa</item>
+        <item>Łączona mapa graficzna</item>
+        <item>Mapa Bernarda Jensena</item>
+        <item>Mapa Rayid (tekstowa)</item>
+        <item>Mapa Rayid</item>
+        <item>Mapa Siegfrieda Rizziego (włoska)</item>
+        <item>Mapa Zupana (niemiecka)</item>
+        <item>Mapa Wernera Theegartena (niemiecka)</item>
+        <item>Mapa Rayid (numeryczna)</item>
+        <item>Mapa Jausasa (francuska)</item>
+        <item>Mapa Josefa Decka (niemiecka)</item>
+        <item>Mapa macicy</item>
+        <item>Okrąg źrenicy</item>
+    </string-array>
+
+</resources>

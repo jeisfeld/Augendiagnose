@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Iridology Unlocker</string>
+    <string name="text_warning">Ostrzeżenie</string>
+    <string name="text_message_missing_main_app">Aplikacja „Iridology Unlocker” działa jako klucz odblokowujący aplikacje „Diagnostyka oka” i „Miniris”. Zainstaluj jedną z tych aplikacji, aby z niej korzystać.</string>
+    <string name="button_install_eye_diagnosis">Zainstaluj „Diagnostyka oka”</string>
+    <string name="button_install_miniris">Zainstaluj „Miniris”</string>
+    <string name="text_thanks">Dziękujemy!</string>
+    <string name="text_message_unlimited_use">Dziękujemy za zakup aplikacji „Iridology Unlocker”. Możesz teraz korzystać z aplikacji „Diagnostyka oka” i „Miniris” na tym urządzeniu bez ograniczeń.</string>
+    <string name="button_ok">OK</string>
+    <string name="title_dialog_error">Błąd</string>
+    <string name="message_dialog_failed_to_open_google_play">Nie udało się otworzyć Google Play.</string>
+
+</resources>

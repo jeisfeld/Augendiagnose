@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="releasenotes_first_usage">
+<![CDATA[
+<h3>Ważne informacje</h3>
+<p>Bezpłatny okres próbny trwa dwa tygodnie i obejmuje ograniczoną liczbę zdjęć.</p>
+<p>Wypróbuj aplikację. Jeśli uznasz ją za przydatną, możesz kupić pakiet Premium w aplikacji i korzystać z niej bez ograniczeń.</p>
+
+<h3>Informacje dla nowych użytkowników</h3>
+<p>Aplikacja służy do porządkowania i wyświetlania zdjęć oczu. Aby zacząć:</p>
+<ol>
+    <li>W ustawieniach wskaż folder wejściowy z nowymi zdjęciami oczu i przyznaj aplikacji dostęp do tego folderu.</li>
+    <li>W Androidzie 10 lub nowszym wskaż folder do przechowywania zdjęć oczu i przyznaj aplikacji dostęp.</li>
+    <li>Skopiuj wszystkie dotychczasowe zdjęcia oczu do folderu wejściowego.</li>
+    <li>Wybierz „Uporządkuj nowe zdjęcia”, przypisz zdjęcia do osób i dat i przenieś je do folderu zdjęć oczu.</li>
+</ol>
+<p>Po przygotowaniu zdjęć wybierz „Wyświetl zdjęcia”, aby je przeglądać i analizować.</p>
+<p>Na większości ekranów pomoc otworzysz znakiem zapytania w prawym górnym rogu.</p>
+<p>Uporządkowane zdjęcia można też wyświetlać w aplikacji dla systemu Windows. Więcej informacji znajdziesz na <a href="https://it-art.de/augendiagnose/windowsapp/">https://it-art.de/augendiagnose/windowsapp/</a>.</p>
+<p><b>Ważne.</b> Aplikacja zapisuje metadane w plikach JPG bez zmiany obrazu. Informacje pozostają dostępne po skopiowaniu zdjęć na inne urządzenie. Niektóre dane, na przykład komentarze, można odczytać również w systemie Windows. Na niektórych urządzeniach lub przy zdjęciach z niektórych aparatów zapis może się nie powieść, a nawet uszkodzić plik JPG. Zachowaj kopie plików przed pierwszym użyciem aplikacji na nowym urządzeniu lub ze zdjęciami z nowego aparatu. W razie takich problemów skontaktuj się z twórcą aplikacji.</p>
+]]>
+    </string>
+    <string-array name="releasenotes_version_notes">
+        <item>Pierwsza wersja. Umożliwia porządkowanie zdjęć w folderze docelowym i wyświetlanie par zdjęć.</item>
+        <item>Dodano podstawową obsługę nakładek.</item>
+        <item>Drobne poprawki.</item>
+        <item>Dodano niestandardową nakładkę.</item>
+        <item>Dodano możliwość wyboru innych zdjęć podczas porządkowania.</item>
+        <item>Ulepszono regulację jasności i kontrastu.</item>
+        <item>Drobne usprawnienia i poprawki.</item>
+        <item>Dodano angielską wersję nakładki.</item>
+        <item>Dodano możliwość otwierania zestawu zdjęć z poziomu innej aplikacji.</item>
+        <item>Dodano obsługę zdjęć w formatach innych niż JPG oraz orientacji zapisanej w EXIF.</item>
+        <item>Dodano drugą niestandardową nakładkę. Ulepszono powiększanie gestem i poprawiono wyświetlanie.</item>
+        <item>Dodano strony pomocy.</item>
+        <item>Dodano zapis położenia nakładki w pliku JPG.</item>
+        <item>Dodano włoską nakładkę i ekran powitalny dla nowych użytkowników. Poprawki błędów.</item>
+        <item>Dodano menu kontekstowe w widoku zdjęcia, zapis kontrastu i jasności oraz edycję komentarzy. Drobne usprawnienia.</item>
+        <item>Dodano usuwanie zdjęć i zmianę daty z menu kontekstowego. Drobne usprawnienia i poprawki.</item>
+        <item>Wprowadzono układ dla tabletów, łączący listę osób z listą zdjęć wybranej osoby.</item>
+        <item>Dodano zapis położenia i powiększenia zdjęcia oraz obsługę nakładek i suwaków w widoku dwóch zdjęć.</item>
+        <item>Zdjęcie pozostaje widoczne podczas edycji komentarza. Poprawki błędów.</item>
+        <item>Dodano wyszukiwanie osób i uproszczono dodawanie nowych osób podczas porządkowania zdjęć.</item>
+        <item>Poprawki błędów.</item>
+        <item>Uproszczono wybór folderów w ustawieniach.</item>
+        <item>Zdjęcia można przenieść z powrotem do folderu wejściowego. Ekran porządkowania pozostaje otwarty, jeśli są kolejne zdjęcia.</item>
+        <item>Dodano nawigację na stronach pomocy. Poprawki błędów.</item>
+        <item>Dodano nowe nakładki i wybór ich koloru. Poprawki błędów.</item>
+        <item>Dodano kolejną nakładkę i stronę informacji o wersjach. Poprawki błędów.</item>
+        <item>Zmieniono skalę suwaka kontrastu. Dodano zapis na zewnętrznej karcie SD w Androidzie 4.4 oraz tłumaczenie na hiszpański.</item>
+        <item>Dodano kolejną nakładkę.</item>
+        <item>Poprawiono między innymi obsługę rozszerzeń plików zapisanych wielkimi literami (JPG).</item>
+        <item>Dodano zmianę języka, sortowanie według nazwiska i usuwanie zdjęć z folderu wejściowego. Najnowsze pary zdjęć są wyświetlane na górze listy. Poprawki błędów.</item>
+        <item>Menu kontekstowe w widoku zdjęcia zastąpiono paskiem narzędzi. Widoczny fragment zdjęcia można wyświetlić w pełnej rozdzielczości. Poprawki błędów.</item>
+        <item>Dodano automatyczne wyświetlanie w pełnej rozdzielczości. W razie spowolnienia lub problemów z działaniem zmień opcję „Wyświetlaj zdjęcie w pełnej rozdzielczości”.</item>
+        <item>Zmieniono opcje pełnej rozdzielczości, aby ograniczyć problemy na urządzeniach z małą ilością pamięci.</item>
+        <item>Poprawki błędów.</item>
+        <item>Dodano zapis na zewnętrznej karcie SD w Androidzie 5. Poprawki błędów.</item>
+        <item>Poprawki błędów.</item>
+        <item>Dodano okna ze wskazówkami i ulepszono obsługę błędów.</item>
+        <item>Dodano informacje o zdjęciu w widoku zdjęcia. Udostępniono aplikację dla Windows. Poprawki błędów.</item>
+        <item>Dodano robienie zdjęć w aplikacji oraz możliwość używania różnych kart SD dla folderu wejściowego i folderu zdjęć. Poprawki błędów.</item>
+        <item>Poprawki błędów.</item>
+        <item>Poprawki błędów.</item>
+        <item>Dodano reklamy (tylko w USA). Poprawki błędów.</item>
+        <item>Poprawki błędów.</item>
+        <item>Dodano darowizny przez zakupy w aplikacji i możliwość wyłączenia reklam. Uporządkowano ustawienia. Poprawki błędów.</item>
+        <item>Zmieniono sposób robienia zdjęć w aplikacji. Bezpłatna wersja stała się wersją próbną. Poprawki błędów.</item>
+        <item>Aparat znów jest opcjonalny.</item>
+        <item>Dodano wybór trybu ostrości i podstawową obsługę funkcji aparatu z Androida 5. Poprawki błędów.</item>
+        <item>Dopasowanie nakładek do rozmiaru i położenia źrenicy.\nPrzesuwanie ekranu aparatu w ustawieniach.\nPoprawki błędów.</item>
+        <item>Poprawki błędów.</item>
+        <item>Poprawki błędów.</item>
+        <item>Mapa Jensena jest dostępna w wielu językach i znajduje się na trzeciej pozycji.\nDodano powiększanie zdjęć w podglądzie po zrobieniu zdjęcia.\nPoprawki błędów.</item>
+        <item>Dodano kreator ustawiania położenia tęczówki i źrenicy.\nDodano mapę Rayid.\nNakładki można przypisywać do poszczególnych przycisków.\nPoprawki błędów.</item>
+        <item>Poprawki błędów.</item>
+        <item>Poprawiono między innymi dostęp do plików w Androidzie 6.</item>
+        <item>Poprawki błędów.</item>
+        <item>Dodano automatyczne wykrywanie położenia tęczówki i źrenicy. Poprawki błędów.</item>
+        <item>Dodano regulację nasycenia i temperatury barwowej. Poprawki błędów.</item>
+        <item>Poprawki błędów.</item>
+        <item>Poprawki błędów.</item>
+        <item>Poprawki błędów.</item>
+        <item>Dodano powiększanie obrazu w aparacie. Poprawki błędów.</item>
+        <item>Poprawki błędów.</item>
+        <item>Dodano ikonę oceny aplikacji. Poprawki błędów.</item>
+        <item>Dodano skrót do nowej aplikacji Eye-Fi. Poprawki błędów.</item>
+        <item>Dodano politykę prywatności.</item>
+        <item>Dodano obsługę pojedynczych zdjęć oka. Poprawki błędów.</item>
+        <item>Dodano udostępnianie zdjęć oczu. Poprawki błędów.</item>
+        <item>Poprawki błędów.</item>
+        <item>Dodano obsługę zewnętrznej lampy błyskowej LED. Poprawki błędów.</item>
+        <item>Poprawki błędów.</item>
+        <item>Dodano obsługę przedniego aparatu i obracanie zdjęć.</item>
+        <item>Poprawki błędów.</item>
+        <item>Poprawki błędów.</item>
+        <item>Dodano możliwość używania systemowego aparatu. Opcję można wyłączyć w ustawieniach aparatu. Poprawki błędów.</item>
+        <item>Dodano wybieranie zdjęć z galerii.</item>
+        <item>Ulepszono obsługę orientacji aparatu. Poprawki błędów.</item>
+        <item>Dodano robienie zdjęć przyciskiem głośności.</item>
+        <item>Poprawki błędów.</item>
+        <item>Poprawki błędów.</item>
+        <item>Dodano tłumaczenie na portugalski. Poprawki błędów.</item>
+        <item>Dodano numeryczną mapę Rayid. Poprawki błędów.</item>
+        <item>Poprawki błędów.</item>
+        <item>Poprawki błędów.</item>
+        <item>Poprawki błędów.</item>
+        <item>Dodano nakładki w językach francuskim i polskim.</item>
+        <item>Dostosowano aplikację do Androida 9. Poprawki błędów.</item>
+        <item>Poprawki błędów.</item>
+        <item>Dodano francuską mapę Jausasa. Poprawki błędów.</item>
+        <item>Zaktualizowano obsługę płatności Google Play. Poprawki błędów.</item>
+        <item>Naprawiono problem z aparatami w tabletach.</item>
+        <item>Przygotowano aplikację do obsługi Androida 11.</item>
+        <item>Wprowadzono obsługę interfejsu API Androida 11.</item>
+        <item>Poprawki błędów.</item>
+        <item>Dostosowano aplikację do Androida 12. Poprawki błędów.</item>
+        <item>Dostosowano aplikację do Androida 13. Poprawki błędów.</item>
+        <item>Zapewniono pełny dostęp do aplikacji w trakcie oczekiwania na płatność za pakiet.</item>
+        <item>Dostosowano aplikację do Androida 14. Poprawki błędów.</item>
+        <item>Poprawki błędów.</item>
+        <item>Dodano tłumaczenie na francuski. Poprawki błędów.</item>
+        <item>Dodano dwie nowe nakładki z mapami tęczówki. Poprawki błędów.</item>
+        <item>Dostosowano aplikację do Androida 15.</item>
+        <item>Dostosowano aplikację do Androida 16.</item>
+        <item>Dostosowano aplikację do Androida 17.</item>
+        <item>Poprawki błędów.</item>
+    </string-array>
+
+</resources>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="message_tip_firstuse">
+<![CDATA[
+<h2>Pierwsze kroki</h2>
+<p>Jeśli folder wejściowy nie jest jeszcze ustawiony, wybierz go w <a href="appcode://selectInputFolder">ustawieniach</a>.</p>
+<p><b>Krok 1.</b> Wybierz „Uporządkuj nowe zdjęcia” i przypisz zdjęciom oczu osoby oraz daty. Aplikacja zmieni nazwy plików i przeniesie je do folderu zdjęć oczu. Przed pierwszym użyciem warto zachować kopie zdjęć w innym miejscu.</p>
+<p><b>Krok 2.</b> Wybierz „Wyświetl zdjęcia”, a następnie osobę, której zdjęcia chcesz zobaczyć. Dotknij zdjęcia, aby je otworzyć.</p>
+<p>Więcej informacji znajdziesz na odpowiednich stronach pomocy.</p>
+]]>
+    </string>
+    <string name="message_tip_organizephotos">
+<![CDATA[
+<h2>Porządkowanie nowych zdjęć</h2>
+<p>Wybierz parę zdjęć oczu jednej osoby i upewnij się, że są poprawnie przypisane do prawego i lewego oka.</p>
+<p>Wpisz nazwę osoby. Aplikacja podpowie datę na podstawie zdjęć. W razie potrzeby możesz ją zmienić.</p>
+<p>Naciśnij „OK”, aby przenieść zdjęcia do folderu aplikacji, w którym będzie można je wyświetlać i porównywać.</p>
+<p>Więcej informacji znajdziesz na odpowiedniej stronie pomocy.</p>
+]]>
+    </string>
+    <string name="message_tip_displaynames">
+<![CDATA[
+<h2>Wyświetlanie zdjęć</h2>
+<p>Na liście są osoby, których zdjęcia oczu zostały już uporządkowane.</p>
+<p>Dotknij nazwy osoby, aby wyświetlić jej pary zdjęć w kolejności według daty.</p>
+<p>Możesz otworzyć jedno zdjęcie lub wybrać dwa do porównania.</p>
+<p>Więcej informacji znajdziesz na odpowiedniej stronie pomocy.</p>
+]]>
+    </string>
+    <string name="message_tip_displaypictures">
+<![CDATA[
+<h2>Wyświetlanie zdjęć</h2>
+<p>Na liście są pary zdjęć oczu jednej osoby.</p>
+<p>Dotknij zdjęcia, aby je otworzyć. Dotknij daty, aby wyświetlić oba zdjęcia z tego dnia.</p>
+<p>Aby porównać dwa dowolne zdjęcia, przytrzymaj pierwsze, a następnie wybierz drugie.</p>
+<p>Więcej informacji znajdziesz na odpowiedniej stronie pomocy.</p>
+]]>
+    </string>
+    <string name="message_tip_displaypicturestablet">
+<![CDATA[
+<h2>Wyświetlanie zdjęć</h2>
+<p>Po lewej stronie są osoby, których zdjęcia oczu zostały już uporządkowane.</p>
+<p>Wybierz osobę, aby po prawej stronie wyświetlić jej pary zdjęć w kolejności według daty.</p>
+<p>Dotknij zdjęcia, aby je otworzyć, lub daty, aby wyświetlić oba zdjęcia z tego dnia.</p>
+<p>Aby porównać dwa dowolne zdjęcia, przytrzymaj pierwsze, a następnie wybierz drugie.</p>
+<p>Więcej informacji znajdziesz na odpowiedniej stronie pomocy.</p>
+]]>
+    </string>
+    <string name="message_tip_displaydetails">
+<![CDATA[
+<h2>Widok szczegółowy</h2>
+<p>Możesz powiększać i przesuwać każde zdjęcie dwoma palcami.</p>
+<p>Suwaki zmieniają jasność i kontrast. Przyciski wyświetlają mapy tęczówki jako nakładki. Te elementy sterujące można pokazywać lub ukrywać.</p>
+<p>Dostępne są też przyciski edycji komentarza i zapisu ustawień widoku.</p>
+]]>
+    </string>
+    <string name="message_tip_jpeg">
+<![CDATA[
+<h2>Obsługiwane formaty zdjęć</h2>
+<p>Aplikacja zapisuje informacje takie jak położenie tęczówki i komentarze bezpośrednio w plikach JPG.</p>
+<p>Informacje pozostają dostępne po skopiowaniu zdjęć na inne urządzenie.</p>
+<p>Pełny zakres funkcji jest dostępny dla plików JPG. W przypadku innych formatów większość funkcji jest niedostępna.</p>
+]]>
+    </string>
+    <string name="message_tip_editcomment">
+<![CDATA[
+<h2>Edycja komentarza</h2>
+<p>Możesz dodać do zdjęcia komentarz, na przykład wyniki diagnostyki oka.</p>
+<p>Komentarz jest zapisywany w pliku JPG. Po skopiowaniu pliku do systemu Windows można go nadal odczytać i edytować.</p>
+<p>Komentarze można zapisywać tylko w plikach JPG.</p>
+]]>
+    </string>
+    <string name="message_tip_overlay_buttons">
+<![CDATA[
+<h2>Nakładki z mapami tęczówki</h2>
+<p>Przyciski z numerami wyświetlają różne mapy tęczówki na zdjęciu.</p>
+<p>Przytrzymaj przycisk, aby przypisać mu inną mapę.</p>
+<p>Przyciskiem koloru możesz zmienić kolor nakładki. Domyślny kolor można zmienić w ustawieniach.</p>
+<p>Przycisk kłódki blokuje lub odblokowuje położenie tęczówki na zdjęciu. Sąsiedni przycisk pozwala zmienić rozmiar i położenie źrenicy.</p>
+<p>W wersji próbnej można używać tylko trzech pierwszych rodzajów map.</p>
+]]>
+    </string>
+    <string name="message_tip_overlay_guided">
+<![CDATA[
+<h2>Ustawianie położenia tęczówki i źrenicy</h2>
+<p>Przy pierwszym użyciu przycisku nakładki kreator prowadzi przez ustawianie tęczówki i źrenicy, aby mapy były prawidłowo dopasowane do zdjęcia.</p>
+<p>Kreator można wyłączyć w sekcji „Ustawienia wyświetlania”.</p>
+<p>Położenie tęczówki można zapisać tylko w plikach JPG.</p>
+]]>
+    </string>
+    <string name="message_tip_saveview">
+<![CDATA[
+<h2>Zapisywanie ustawień widoku</h2>
+<p>Możesz zapisać położenie zdjęcia oraz ustawienia jasności i kontrastu, aby zachować je przy ponownym otwarciu zdjęcia.</p>
+<p>Możesz także przywrócić ustawienia domyślne.</p>
+<p>Ustawienia można zapisywać tylko w plikach JPG.</p>
+]]>
+    </string>
+    <string name="message_tip_clarity">
+<![CDATA[
+<h2>Pełna rozdzielczość</h2>
+<p>Przycisk pozwala wyświetlić widoczny fragment zdjęcia w pełnej rozdzielczości.</p>
+<p>W ustawieniach można włączyć automatyczne wczytywanie. Na urządzeniach z małą ilością pamięci pełna rozdzielczość może powodować problemy.</p>
+]]>
+    </string>
+    <string name="message_tip_external_flash">
+<![CDATA[
+<h2>Używanie zewnętrznej lampy błyskowej</h2>
+<p>Włączaj tryb zewnętrznej lampy błyskowej LED tylko wtedy, gdy jest ona podłączona do gniazda słuchawkowego.</p>
+<p>Aby wyzwolić błysk, ustaw maksymalną głośność multimediów.</p>
+]]>
+    </string>
+    <string name="message_tip_external_flash_pref">
+<![CDATA[
+<h2>Używanie zewnętrznej lampy błyskowej</h2>
+<p>Podczas korzystania z aparatu i gniazda słuchawkowego aplikacja pyta, czy użyć zewnętrznej lampy błyskowej LED.</p>
+<p>To pytanie można wyłączyć w ustawieniach aparatu.</p>
+]]>
+    </string>
+
+</resources>

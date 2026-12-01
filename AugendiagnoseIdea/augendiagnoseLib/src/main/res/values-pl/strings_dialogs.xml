@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="title_dialog_change_name">Zmień nazwę osoby</string>
+    <string name="title_dialog_error">Błąd</string>
+    <string name="title_dialog_info">Informacja</string>
+    <string name="title_dialog_image_info">Informacje o zdjęciu</string>
+    <string name="title_dialog_confirmation">Potwierdzenie</string>
+    <string name="title_dialog_select_folder">Wybierz folder</string>
+    <string name="title_dialog_tip">Wskazówka</string>
+    <string name="message_dialog_no_picture"><![CDATA[[HTML]W folderze wejściowym nie ma zdjęć.<br><br>Możesz <a href="appcode://selectInputFolder">zmienić folder wejściowy</a> i spróbować ponownie.<br><br>Możesz też zaimportować zdjęcia z galerii.]]></string>
+    <string name="message_dialog_no_photos_for_name">Brak zdjęć oczu</string>
+    <string name="message_dialog_no_photos_in_input_folder">W folderze wejściowym nie ma zdjęć. Możesz zaimportować zdjęcia z galerii.</string>
+    <string name="message_dialog_select_name">Wybierz osobę.</string>
+    <string name="message_dialog_organized_photos">Wybrane zdjęcia zostały uporządkowane. Pozostały jeszcze zdjęcia do uporządkowania.</string>
+    <string name="message_dialog_cannot_create_folder">Nie można utworzyć folderu %1$s.</string>
+    <string name="message_dialog_cannot_write_to_folder">Nie można zapisywać w folderze %1$s. Wybierz inny folder w pamięci wewnętrznej lub na karcie SD.</string>
+    <string name="message_dialog_cannot_change_date">Nie można zmienić daty zdjęć osoby %1$s z %2$s na %3$s, ponieważ są już zdjęcia z tą datą.</string>
+    <string name="message_dialog_no_organized_photos">Brak uporządkowanych zdjęć do wyświetlenia. Najpierw zrób zdjęcia obu oczu i przypisz im osobę oraz datę.</string>
+    <string name="message_dialog_file_does_not_exist">Plik %1$s nie istnieje.</string>
+    <string name="message_dialog_failed_to_move_file">Nie udało się przenieść pliku %1$s do %2$s.</string>
+    <string name="message_dialog_failed_to_move_folder_partially">Wystąpił błąd podczas przenoszenia folderu %1$s do %2$s. Sprawdź oba foldery i przenieś pliki do właściwego folderu.</string>
+    <string name="message_dialog_failed_to_rename_file">Nie udało się zmienić nazwy pliku %1$s na %2$s.</string>
+    <string name="message_dialog_failed_to_delete_file">Nie udało się usunąć zdjęcia %1$s.</string>
+    <string name="message_dialog_failed_to_delete_all_files">Nie udało się usunąć wszystkich plików z folderu wejściowego.</string>
+    <string name="message_dialog_failed_to_delete_file_for_date">Nie udało się usunąć zdjęć osoby %1$s z dnia %2$s.</string>
+    <string name="message_dialog_failed_to_move_file_for_date">Nie udało się przenieść zdjęć osoby %1$s z dnia %2$s.</string>
+    <string name="message_dialog_failed_to_delete_folder">Nie udało się usunąć folderu osoby %1$s.</string>
+    <string name="message_dialog_failed_to_change_date">Nie udało się zmienić daty zdjęć osoby %1$s z %2$s na %3$s.</string>
+    <string name="message_dialog_failed_to_store_metadata">Nie udało się zapisać metadanych w pliku %1$s.</string>
+    <string name="message_dialog_failed_to_store_exif">Nie udało się zapisać metadanych EXIF w pliku %1$s. Skontaktuj się z twórcą aplikacji.</string>
+    <string name="message_dialog_failed_to_access_camera">Nie udało się uzyskać dostępu do aparatu.\n\nSzczegóły błędu: %1$s</string>
+    <string name="message_dialog_failed_to_open_google_play">Nie udało się otworzyć Google Play.</string>
+    <string name="message_dialog_trial_names">W wersji próbnej można dodać maksymalnie trzy osoby. Kup pakiet Premium, aby uzyskać nieograniczony dostęp.</string>
+    <string name="message_dialog_trial_time">Z wersji próbnej aplikacji można korzystać przez dwa tygodnie. Kup pakiet Premium, aby uzyskać nieograniczony dostęp.</string>
+    <string name="message_dialog_trial_pending">Zakup pakietu Premium oczekuje na sfinalizowanie. Sprawdź, czy płatność została dokończona.</string>
+    <string name="message_dialog_trial_overlays">Wersja próbna aplikacji pozwala używać tylko trzech nakładek. Kup pakiet Premium, aby uzyskać nieograniczony dostęp.</string>
+    <string name="message_dialog_purchase_thanks">Dziękujemy za zakup!</string>
+    <string name="message_dialog_purchase_thanks_premium">Dziękujemy za zakup! Możesz teraz korzystać z aplikacji bez ograniczeń.</string>
+    <string name="message_dialog_purchase_thanks_pending">Dziękujemy za zakup! Sprawdź, czy płatność została dokończona.</string>
+    <string name="message_dialog_select_extsdcard">W następnym oknie Androida wybierz kartę SD lub jeden z jej folderów i potwierdź wybór u dołu.</string>
+    <string name="message_dialog_select_photos_folder">W następnym oknie Androida wybierz folder do przechowywania zdjęć oczu i potwierdź wybór u dołu.</string>
+    <string name="message_dialog_select_photos_folder_saf_new">W następnym oknie Androida wybierz folder do przechowywania zdjęć oczu i potwierdź wybór u dołu. Aplikacja zapisze zdjęcia w nowym podfolderze „%1$s” w wybranym folderze.</string>
+    <string name="message_dialog_select_photos_folder_saf">Aby działać w najnowszych wersjach Androida, aplikacja musi ponownie poprosić o dostęp do folderu. W następnym oknie wybierz folder „%1$s”, w którym przechowujesz zdjęcia oczu, i potwierdź dostęp.</string>
+    <string name="message_dialog_changed_photos_folder">Wybrano inny folder („%2$s”). Wybierz folder „%1$s”, w którym znajdują się dotychczasowe zdjęcia oczu.</string>
+    <string name="message_dialog_select_input_folder">W następnym oknie Androida wybierz folder wejściowy dla nowych zdjęć oczu i potwierdź wybór u dołu.</string>
+    <string name="message_dialog_select_input_folder_saf">Aby działać w najnowszych wersjach Androida, aplikacja musi ponownie poprosić o dostęp do folderu. W następnym oknie wybierz folder wejściowy dla nowych zdjęć oczu „%1$s” i potwierdź dostęp.</string>
+    <string name="message_dialog_changed_input_folder">Wybrano inny folder („%2$s”). Wybierz dotychczasowy folder wejściowy „%1$s”.</string>
+    <string name="message_dialog_migrate_saf_now">W Androidzie 11 trzeba przyznać aplikacji dodatkowe uprawnienia, aby nadal mogła odczytywać i zapisywać zdjęcia oczu na urządzeniu. Czy chcesz przyznać te uprawnienia teraz?</string>
+    <string name="message_dialog_migrate_saf_postpone">Czy aplikacja ma zapytać o dostęp przy następnym uruchomieniu, czy dopiero po aktualizacji do Androida 11?</string>
+    <string name="message_dialog_unformatted_file">Plik %1$s ma nieprawidłowy format.</string>
+    <string name="message_dialog_confirm_delete_date">Czy usunąć zdjęcia osoby %1$s z dnia %2$s?</string>
+    <string name="message_dialog_confirm_delete_folder">Czy usunąć osobę %1$s wraz ze wszystkimi zdjęciami?</string>
+    <string name="message_dialog_confirm_delete_photo">Czy usunąć zdjęcie %1$s?</string>
+    <string name="message_dialog_confirm_delete_two_photos">Czy usunąć oba zdjęcia?</string>
+    <string name="message_dialog_confirm_delete_all_photos">Czy usunąć wszystkie zdjęcia z folderu wejściowego?</string>
+    <string name="message_dialog_confirm_no_jpeg">Wybrane zdjęcia nie są w formacie JPG. Niektóre funkcje, w tym zapisywanie informacji w zdjęciach, nie będą dostępne. Czy kontynuować?</string>
+    <string name="message_dialog_confirm_overwrite">Dla osoby „%1$s” są już zdjęcia z dnia %2$s. Czy zastąpić je nowymi?\n\nMożesz też wybrać inną osobę lub datę.</string>
+    <string name="message_dialog_confirm_need_file_permission">Aplikacja potrzebuje dostępu do pamięci zewnętrznej, aby odczytywać zdjęcia. Przyznaj dostęp.</string>
+    <string name="message_dialog_confirm_need_camera_permission">Przyznaj dostęp do aparatu.</string>
+    <string name="message_dialog_confirm_missing_permission">Aplikacja zostanie zamknięta, ponieważ brakuje wymaganych uprawnień.</string>
+    <string name="message_dialog_confirm_rate_app">Jeśli podoba Ci się aplikacja, poleć ją innym.\n\nCzy chcesz ją ocenić w Google Play?</string>
+    <string name="message_dialog_confirm_rate_icon">Czy usunąć ikonę oceny z aplikacji?</string>
+    <string name="message_dialog_confirm_external_flash">Czy użyć zewnętrznej lampy błyskowej LED podłączonej do gniazda słuchawkowego?</string>
+    <string name="message_dialog_outofmemoryerror">Aplikacja została zamknięta z powodu braku pamięci. Jeśli problem się powtarza, w ustawieniach wybierz „Wczytuj tylko na żądanie” w opcji „Wyświetlaj zdjęcie w pełnej rozdzielczości” i zmniejsz maksymalny rozmiar bitmapy.</string>
+    <string name="message_dialog_hints_will_be_shown">Aplikacja będzie znów wyświetlać wszystkie wskazówki, także wcześniej wyłączone. Każdą z nich można wyłączyć osobno.</string>
+    <string name="message_dialog_no_hints_will_be_shown">Aplikacja nie będzie już wyświetlać dotychczasowych wskazówek. Wskazówki dodane w przyszłych wersjach będą wyświetlane.</string>
+    <string name="message_dialog_triggering_purchase">Rozpoczynanie zakupu w Google Play…</string>
+    <string name="message_dialog_blocked_user_key">Klucz użytkownika „%1$s” został cofnięty z powodu nadużycia.</string>
+    <string name="message_guide_resize_iris">Dostosuj powiększenie zdjęcia tak, aby tęczówka wypełniła okrąg. Następnie naciśnij „OK”.</string>
+    <string name="message_guide_resize_pupil">Dostosuj powiększenie zdjęcia tak, aby źrenica wypełniła okrąg. Następnie naciśnij „OK”.</string>
+    <string name="imageinfo_line_filename">Nazwa pliku:</string>
+    <string name="imageinfo_line_filedate">Data pliku:</string>
+    <string name="imageinfo_line_name">Osoba:</string>
+    <string name="imageinfo_line_comment">Komentarz:</string>
+
+</resources>

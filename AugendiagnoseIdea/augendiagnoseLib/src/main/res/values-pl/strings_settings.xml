@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="title_activity_settings">Ustawienia</string>
+    <string name="pref_screen_input_settings">Ustawienia importu</string>
+    <string name="pref_screen_storage_settings">Ustawienia pamięci i zapisu</string>
+    <string name="pref_screen_display_settings">Ustawienia wyświetlania</string>
+    <string name="pref_screen_camera_settings">Ustawienia aparatu</string>
+    <string name="pref_screen_overlay_settings">Konfiguracja przycisków nakładek</string>
+    <string name="pref_screen_premium_settings">Pakiety Premium i pomoc</string>
+    <string name="pref_title_folder_photos">Folder zdjęć oczu</string>
+    <string name="pref_default_folder_photos">__ext_storage__/EyePhotos</string>
+    <string name="pref_default_folder_name_photos">EyePhotos</string>
+    <string name="pref_default_folder_photos_11">__app_storage__/EyePhotos</string>
+    <string name="pref_title_folder_input">Folder wejściowy dla nowych zdjęć oczu</string>
+    <string name="pref_title_max_bitmap_size">Maksymalny rozmiar bitmapy</string>
+    <string name="pref_title_eye_sequence_choice">Ostatnie zdjęcie przedstawia prawe oko</string>
+    <string name="pref_title_sort_by_last_name">Sortuj według nazwiska</string>
+    <string name="pref_title_guided_topo_setup">Kreator ustawiania położenia tęczówki i źrenicy</string>
+    <string name="pref_title_store_options">Zapisuj dodatkowe dane w plikach JPG</string>
+    <string name="pref_title_automatic_iris_detection">Automatyczne wykrywanie tęczówki</string>
+    <string name="pref_title_full_resolution">Wyświetlaj zdjęcie w pełnej rozdzielczości</string>
+    <string name="pref_title_overlay_color">Domyślny kolor nakładek</string>
+    <string name="pref_title_language">Język</string>
+    <string name="pref_title_user_key">Klucz użytkownika</string>
+    <string name="pref_title_enable_flash">Włącz lampę błyskową</string>
+    <string name="pref_title_enable_flash_ext">Włącz zewnętrzną lampę błyskową LED</string>
+    <string name="pref_title_use_front_camera">Używaj przedniego aparatu</string>
+    <string name="pref_title_enable_external_camera">Pokaż skrót do aparatu systemowego</string>
+    <string name="pref_title_camera_api_version">Zgodność aparatu</string>
+    <string name="pref_title_camera_screen_position">Położenie ekranu aparatu</string>
+    <string name="pref_title_overlay_button">Przycisk nakładki %1$s</string>
+    <string name="pref_value_overlay_button_empty">(Nieużywany)</string>
+    <string name="pref_title_show_rating_icon">Wyświetl ikonę oceny</string>
+    <string-array name="pref_list_titles_folder_input">
+        <item>Folder wejściowy Eye-Fi</item>
+        <item>Domyślny folder aparatu</item>
+        <item>Własny folder</item>
+    </string-array>
+    <string-array name="pref_list_titles_folder_photos">
+        <item>Domyślny folder</item>
+        <item>Własny folder</item>
+    </string-array>
+    <string-array name="pref_list_values_folder_photos">
+        <item>__ext_storage__/EyePhotos</item>
+        <item>__custom__</item>
+    </string-array>
+    <string-array name="pref_list_titles_max_bitmap_size">
+        <item>4096</item>
+        <item>2880</item>
+        <item>2048 (zalecane)</item>
+        <item>1440</item>
+        <item>1024</item>
+        <item>720</item>
+        <item>512</item>
+    </string-array>
+    <string-array name="pref_list_titles_store_options">
+        <item>Zapisuj w EXIF</item>
+        <item>Zapisuj w polach niestandardowych</item>
+        <item>Nie zapisuj danych w zdjęciach</item>
+    </string-array>
+    <string-array name="pref_list_titles_full_resolution">
+        <item>Zawsze wczytuj automatycznie</item>
+        <item>Wczytuj automatycznie przy wyświetlaniu jednego zdjęcia</item>
+        <item>Wczytuj tylko na żądanie</item>
+    </string-array>
+    <string-array name="pref_list_titles_language">
+        <item>Język systemu</item>
+        <item>English</item>
+        <item>Deutsch</item>
+        <item>Español</item>
+        <item>Português</item>
+        <item>Français</item>
+        <item>Polski</item>
+    </string-array>
+    <string-array name="pref_list_titles_camera_api_version">
+        <item>Android 4</item>
+        <item>Android 5</item>
+    </string-array>
+    <string-array name="pref_list_titles_camera_screen_position">
+        <item>Pełny ekran</item>
+        <item>Przesunięcie w prawo</item>
+        <item>Przesunięcie w lewo</item>
+    </string-array>
+
+</resources>

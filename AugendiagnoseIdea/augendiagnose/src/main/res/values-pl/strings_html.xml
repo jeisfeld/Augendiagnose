@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="html_release_notes_base"><![CDATA[<h2>Diagnostyka oka – informacje o wersjach</h2>]]></string>
+    <string name="html_overview" formatted="false">
+<![CDATA[
+<h2>Diagnostyka oka – przegląd</h2>
+<p>Aplikacja umożliwia przeglądanie zdjęć oczu na urządzeniu z Androidem, aby wspierać diagnostykę.</p>
+<h3>Najważniejsze funkcje</h3>
+<ul>
+    <li>Porządkowanie zdjęć oczu według osoby, daty oraz strony (prawe lub lewe oko).</li>
+    <li>Jednoczesne wyświetlanie dwóch zdjęć z osobnym powiększaniem każdego z nich. Można porównywać zdjęcia obu oczu, zdjęcia z różnych dat lub osób, a także zdjęcie z mapą tęczówki.</li>
+    <li>Zmiana jasności i kontrastu oraz nakładanie mapy tęczówki na zdjęcie.</li>
+    <li>Zapisywanie w zdjęciach informacji takich jak ustawienia jasności i komentarze. Pełny zakres funkcji jest dostępny dla zdjęć w formacie JPG.</li>
+</ul>
+
+<h3>Główne czynności</h3>
+<h4>Krok 1. Uporządkuj zdjęcia</h4>
+<p>Aplikacja szuka nowych zdjęć oczu w folderze wejściowym. Domyślnie jest to folder aplikacji Eye-Fi lub folder aparatu. Możesz zmienić go w ustawieniach.</p>
+<p>Na ekranie „Uporządkuj nowe zdjęcia” przypisz zdjęcia z folderu wejściowego do osoby i daty. Aplikacja zmieni nazwy plików i przeniesie je do folderu zdjęć oczu.</p>
+<p>Możesz też robić zdjęcia aparatem urządzenia bezpośrednio w aplikacji. Zdjęcia zwykle mają niższą jakość niż zdjęcia z profesjonalnego aparatu, ale można użyć nakładki makro, takiej jak <a href="https://sites.google.com/view/irisocamera/home/english/miniris-eng" target="_blank">Miniris-2</a> lub <a href="https://sites.google.com/view/irisocamera/home/english/iricell-eng" target="_blank">Iricell</a>.</p>
+<h4>Krok 2. Wyświetl zdjęcia</h4>
+<p>Po uporządkowaniu zdjęć możesz wyświetlić jedno z nich w widoku szczegółowym, dostosować jasność i kontrast, użyć nakładki z mapą tęczówki lub dodać komentarz. Możesz też otworzyć dwa zdjęcia naraz i powiększać każde niezależnie.</p>
+
+<h3>Okres próbny i zakupy w aplikacji</h3>
+<p>Z aplikacji można korzystać bezpłatnie przez dwa tygodnie. Dalsze korzystanie wymaga jednorazowego zakupu pakietu w aplikacji.</p>
+
+<h3>Aplikacja dla Windows</h3>
+<p>Uporządkowane zdjęcia można też wyświetlać w aplikacji dla systemu Windows. Więcej informacji znajdziesz na <a href="https://it-art.de/augendiagnose/en/windowsapp/">https://it-art.de/augendiagnose/en/windowsapp/</a>.</p>
+
+<h3>Zapisywanie danych</h3>
+<p>Aplikacja zapisuje informacje takie jak położenie tęczówki i komentarze bezpośrednio w plikach JPG. Informacje pozostają dostępne po skopiowaniu zdjęć na inne urządzenie. Niektóre dane, na przykład komentarze, można odczytać również w systemie Windows.</p>
+<p>Na niektórych urządzeniach lub przy zdjęciach z niektórych aparatów zapis może się nie powieść, a nawet uszkodzić plik JPG. Zachowaj kopie plików przynajmniej przed pierwszym użyciem aplikacji na nowym urządzeniu lub ze zdjęciami z nowego aparatu.</p>
+
+<a name="privacy"></a>
+<h3>Polityka prywatności</h3>
+<p>Aplikacja „Diagnostyka oka” korzysta z aparatu do robienia zdjęć oczu. Aplikacja nie przechowuje, nie zbiera ani nie przesyła żadnych danych osobowych. Wszystkie wykonane zdjęcia są zapisywane lokalnie na urządzeniu.</p>
+]]>
+    </string>
+    <string name="html_settings" formatted="false">
+<![CDATA[
+<h2>Ustawienia</h2>
+
+<h3>Ustawienia importu</h3>
+<table width="100%" border="1">
+    <tr><td width="30%" valign="top">Folder wejściowy dla nowych zdjęć oczu</td>
+        <td width="70%" valign="top"><p>Aplikacja importuje stąd nowe zdjęcia oczu. Domyślnie jest to folder docelowy aplikacji Eye-Fi lub zwykły folder aparatu. Możesz też wybrać inny folder.</p>
+        <p>Aparat w urządzeniu mobilnym często nie wystarcza do wykonania zdjęć oczu wysokiej jakości. Można użyć zewnętrznego aparatu z kartą Eye-Fi, która przesyła zdjęcia przez Wi-Fi na urządzenie mobilne.</p></td></tr>
+    <tr><td width="30%" valign="top">Ostatnie zdjęcie przedstawia prawe oko</td>
+        <td width="70%" valign="top">Określa, które oko jest na ostatnim zdjęciu. Domyślnie jest to lewe oko, co oznacza, że najpierw fotografujesz prawe oko.</td></tr>
+</table>
+
+<h3>Ustawienia wyświetlania</h3>
+<table width="100%" border="1">
+    <tr><td width="30%" valign="top">Sortuj według nazwiska</td>
+        <td width="70%" valign="top">Sortuje osoby według nazwiska zamiast według całej wpisanej nazwy.</td></tr>
+    <tr><td width="30%" valign="top">Kreator ustawiania położenia tęczówki i źrenicy</td>
+        <td width="70%" valign="top">Włącza instrukcje dopasowania tęczówki i źrenicy przed wyświetleniem nakładek.</td></tr>
+    <tr><td width="30%" valign="top">Domyślny kolor nakładek</td>
+        <td width="70%" valign="top">Określa domyślny kolor nakładek z mapami tęczówki. Standardowo jest to czerwony.</td></tr>
+    <tr><td width="30%" valign="top">Język</td>
+        <td width="70%" valign="top">Zmiana języka powoduje ponowne uruchomienie aplikacji.</td></tr>
+    <tr><td width="30%" valign="top">Pokaż wszystkie wskazówki</td>
+        <td width="70%" valign="top">Ponownie włącza wyświetlanie wszystkich wskazówek.</td></tr>
+    <tr><td width="30%" valign="top">Ukryj wszystkie wskazówki</td>
+        <td width="70%" valign="top">Wyłącza wszystkie dotychczasowe wskazówki. Jest to przydatne po ponownej instalacji, jeśli znasz już aplikację.</td></tr>
+</table>
+
+<h3>Ustawienia pamięci i zapisu</h3>
+<table width="100%" border="1">
+    <tr><td width="30%" valign="top">Folder zdjęć oczu</td>
+        <td width="70%" valign="top"><p>Aplikacja przechowuje tutaj uporządkowane zdjęcia oczu. Zwykle nie trzeba zmieniać tego folderu. Możesz z niego skopiować zdjęcia na inne urządzenia.</p>
+        <p>Domyślny folder to „EyePhotos”.</p>
+        <p>Możesz wybrać folder w pamięci urządzenia lub na karcie SD. W Androidzie 4.4 (KitKat) korzystanie z karty SD ma ograniczenia, które mogą spowolnić niektóre operacje. W Androidzie 5 wybór folderu na karcie SD wymaga przyznania dostępu przez systemowy mechanizm Storage Access Framework.</p></td></tr>
+    <tr><td width="30%" valign="top">Maksymalny rozmiar bitmapy</td>
+        <td width="70%" valign="top">Zdjęcia są zmniejszane do tego rozmiaru przed wyświetleniem, aby oszczędzać pamięć urządzenia. Wartość domyślna to 2048. Na urządzeniach z małą ilością pamięci może być konieczny wybór mniejszej wartości, na przykład 1024. Zbyt duża wartość może doprowadzić do zamknięcia aplikacji.</td></tr>
+    <tr><td width="30%" valign="top">Wyświetlaj zdjęcie w pełnej rozdzielczości</td>
+        <td width="70%" valign="top"><p>Pełna rozdzielczość pozwala zobaczyć więcej szczegółów, ale zwiększa zużycie pamięci i obciążenie procesora.</p>
+        <ul>
+            <li><b>Zawsze wczytuj automatycznie.</b> Zdjęcia są zawsze przechowywane w pamięci w pełnej rozdzielczości. Daje to najlepszy efekt na wydajnych urządzeniach, ale przy zbyt małej ilości pamięci aplikacja może się zamknąć.</li>
+            <li><b>Wczytuj automatycznie przy wyświetlaniu jednego zdjęcia.</b> Aplikacja używa pełnej rozdzielczości tylko w widoku pojedynczego zdjęcia. Wymaga to o połowę mniej pamięci.</li>
+            <li><b>Wczytuj tylko na żądanie.</b> Aplikacja domyślnie wyświetla zdjęcia w mniejszej rozdzielczości. Oszczędza to pamięć i moc obliczeniową, ale może ukryć szczegóły. Przycisk lupy <img src="../drawable/ic_clarity.png" /> pozwala wyświetlić bieżący fragment w pełnej rozdzielczości.</li>
+        </ul></td></tr>
+    <tr><td width="30%" valign="top">Zapisuj dodatkowe dane w plikach JPG</td>
+        <td width="70%" valign="top"><p>Określa, jakie dane aplikacja może zapisać w plikach JPG.</p>
+        <ul>
+            <li><b>Zapisuj w EXIF (zalecane).</b> Aplikacja zapisuje informacje w pliku JPG, również w standardowych polach widocznych w systemie Windows.</li>
+            <li><b>Zapisuj w polach niestandardowych.</b> Aplikacja zapisuje informacje w osobnych polach pliku JPG. Standardowe pola pozostają bez zmian, więc dane nie są widoczne w systemie Windows.</li>
+            <li><b>Nie zapisuj danych w zdjęciach.</b> Aplikacja nie zapisuje informacji w plikach JPG. Ogranicza to dostępne funkcje.</li>
+        </ul></td></tr>
+    <tr><td width="30%" valign="top">Automatyczne wykrywanie tęczówki</td>
+        <td width="70%" valign="top">Aplikacja może automatycznie wyszukiwać tęczówkę i źrenicę na zdjęciu. Ułatwia to dopasowanie nakładek, ale obciąża urządzenie, a wynik może wymagać poprawienia.</td></tr>
+</table>
+
+<h3>Ustawienia aparatu</h3>
+<table width="100%" border="1">
+    <tr><td width="30%" valign="top">Zgodność aparatu</td>
+        <td width="70%" valign="top">Na urządzeniach z Androidem 5 lub nowszym możesz zdecydować, czy aparat ma korzystać z funkcji wprowadzonych w Androidzie 5. W razie problemów ze zgodnością wybierz „Android 4”.</td></tr>
+    <tr><td width="30%" valign="top">Włącz lampę błyskową</td>
+        <td width="70%" valign="top">Włącza możliwość korzystania z lampy. Opcja jest domyślnie wyłączona, ponieważ używanie lampy blisko oka jest niebezpieczne.</td></tr>
+    <tr><td width="30%" valign="top">Włącz zewnętrzną lampę błyskową LED</td>
+        <td width="70%" valign="top">Włącza obsługę lampy „Flash &amp; Fill-in Light” podłączonej do gniazda słuchawkowego.</td></tr>
+    <tr><td width="30%" valign="top">Używaj przedniego aparatu</td>
+        <td width="70%" valign="top">Do robienia zdjęć możesz wybrać przedni aparat. Domyślnie używany jest tylny.</td></tr>
+    <tr><td width="30%" valign="top">Pokaż skrót do aparatu systemowego</td>
+        <td width="70%" valign="top">Wyświetla przycisk otwierający systemową aplikację aparatu.</td></tr>
+    <tr><td width="30%" valign="top">Położenie ekranu aparatu</td>
+        <td width="70%" valign="top">Jeśli pasek mocujący Miniris zasłania przyciski na ekranie, przesuń ekran aparatu w prawo lub w lewo.</td></tr>
+</table>
+
+<h3>Konfiguracja przycisków nakładek</h3>
+<p>Przypisz mapy tęczówki do przycisków nakładek. To samo możesz zrobić podczas wyświetlania zdjęcia, przytrzymując przycisk nakładki.</p>
+
+<h3>Pakiety Premium i pomoc</h3>
+<p>Możesz kupić pakiet Premium, aby uzyskać nieograniczony dostęp do wszystkich funkcji aplikacji.</p>
+
+<h3>Pozostałe opcje</h3>
+<table width="100%" border="1">
+    <tr><td width="30%" valign="top">Usuń reklamy (tylko dla użytkowników starszych wersji)</td>
+        <td width="70%" valign="top">Pozwala wyłączyć wszystkie reklamy (obecnie tylko w USA). Funkcję można odblokować przez darowiznę lub klucz użytkownika.</td></tr>
+    <tr><td width="30%" valign="top">Skontaktuj się z twórcą aplikacji</td>
+        <td width="70%" valign="top">Możesz wysłać wiadomość e-mail z sugestią lub opisem problemu.</td></tr>
+    <tr><td width="30%" valign="top">Klucz użytkownika</td>
+        <td width="70%" valign="top">Odblokowuje dodatkowe funkcje aplikacji.</td></tr>
+</table>
+]]>
+    </string>
+    <string name="html_organize_photos" formatted="false">
+<![CDATA[
+<h2>Porządkowanie zdjęć</h2>
+<p>Ekran pokazuje dwa najnowsze zdjęcia z folderu wejściowego.</p>
+<p>Przyciskiem „Zamień” możesz zamienić przypisanie obu zdjęć do prawego i lewego oka.</p>
+<p>Po wybraniu „Inne zdjęcia” możesz dotknąć jednego lub dwóch zdjęć z folderu wejściowego. Przytrzymanie zdjęcia otwiera menu, z którego można je usunąć.</p>
+<p>W polu „Wybierz osobę” wskaż istniejącą osobę lub wpisz nową nazwę.</p>
+<p>W polu „Wybierz datę” możesz zmienić datę przypisaną do zdjęć. Domyślnie podpowiadana jest data wykonania. Aplikacja pozwala zapisać jedną parę zdjęć danej osoby z danego dnia.</p>
+<p>Przycisk „OK” przenosi wybraną parę do folderu zdjęć oczu i przypisuje ją do osoby i daty.</p>
+<p>Dotknij pary zdjęć, aby wyświetlić oba zdjęcia w widoku szczegółowym.</p>
+]]>
+    </string>
+    <string name="html_display_photos" formatted="false">
+<![CDATA[
+<h2>Wyświetlanie zdjęć</h2>
+<p>Wybierz osobę, której zdjęcia oczu chcesz zobaczyć. Aplikacja wyświetli wszystkie jej zdjęcia, uporządkowane według daty.</p>
+<ul>
+    <li>Dotknij zdjęcia, aby otworzyć je w widoku szczegółowym.</li>
+    <li>Dotknij daty, aby wyświetlić oba zdjęcia z danego dnia.</li>
+    <li>Aby porównać zdjęcia z różnych dni, przytrzymaj jedno zdjęcie, a następnie wybierz drugie.</li>
+    <li>Aby porównać zdjęcia dwóch osób, przytrzymaj zdjęcie pierwszej osoby, a następnie wybierz zdjęcie drugiej.</li>
+</ul>
+<p>Grafiki z mapami tęczówki można porządkować tak samo jak zdjęcia oczu i porównywać je ze zdjęciami. Mapy dostępne w aplikacji mają postać nakładek.</p>
+
+<h3>Dodatkowe opcje na liście</h3>
+<ul>
+    <li>Przytrzymaj nazwę osoby, aby ją zmienić lub usunąć osobę.</li>
+    <li>Przytrzymaj datę na liście zdjęć osoby, aby ją zmienić, usunąć zdjęcia z tego dnia lub przenieść zdjęcia z powrotem do folderu wejściowego, na przykład w celu przypisania ich innej osobie.</li>
+</ul>
+
+<h3>Dodatkowe opcje w widoku szczegółowym</h3>
+<p>W widoku jednego lub dwóch zdjęć możesz:</p>
+<ul>
+    <li>Zmienić jasność <img src="../drawable/ic_seek_brightness.png" /> i kontrast <img src="../drawable/ic_seek_contrast.png" />, a także nasycenie <img src="../drawable/ic_seek_saturation.png" /> i temperaturę barwową <img src="../drawable/ic_seek_color_temperature.png" />.</li>
+    <li>Obrócić zdjęcie przyciskiem <img src="../drawable/ic_btn_rotate.png" class="frameless" />.</li>
+    <li><p>Wyświetlić mapę tęczówki za pomocą okrągłego przycisku <img src="../drawable/ic_btn_wheel.png" class="frameless" /> lub przycisków z numerami. Dopasuj nakładkę do tęczówki i zapisz położenie przyciskiem kłódki <img src="../drawable/ic_lock_open.png" />.</p>
+        <p>Przytrzymaj przycisk z numerem, aby zmienić przypisaną nakładkę. Przytrzymanie ostatniego przycisku pozwala też go usunąć lub dodać kolejny.</p></li>
+    <li>Ustawić rozmiar źrenicy dla nakładek przyciskiem <img src="../drawable/ic_btn_pupil_0.png" class="frameless" />. Źrenicę można pozostawić na środku <img src="../drawable/ic_btn_pupil_1.png" class="frameless" /> lub przesuwać swobodnie <img src="../drawable/ic_btn_pupil_2.png" class="frameless" />.</li>
+    <li>Zapisać ustawienia jasności i kontrastu przyciskiem zapisu <img src="../drawable/ic_action_save.png" />.</li>
+    <li>Zapisać położenie i powiększenie tym samym przyciskiem <img src="../drawable/ic_action_save.png" />.</li>
+    <li>Udostępnić zdjęcie przyciskiem <img src="../drawable/ic_action_share.png" />.</li>
+    <li>Zmienić komentarz do zdjęcia przyciskiem <img src="../drawable/ic_comment.png" />.</li>
+</ul>
+<p>Elementy sterujące można pokazać lub ukryć za pomocą przycisku <img src="../drawable/ic_tools_up.png" /> <img src="../drawable/ic_tools_down.png" /> <img src="../drawable/ic_tools_left.png" /> <img src="../drawable/ic_tools_right.png" />.</p>
+]]>
+    </string>
+
+</resources>

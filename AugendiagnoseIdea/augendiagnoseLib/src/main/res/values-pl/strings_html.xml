@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="html_navigation_overview">Przegląd</string>
+    <string name="html_navigation_settings">Ustawienia</string>
+    <string name="html_navigation_organize_photos">Porządkowanie zdjęć</string>
+    <string name="html_navigation_display_photos">Wyświetlanie zdjęć</string>
+    <string name="html_navigation_release_notes">Informacje o wersjach</string>
+
+</resources>
