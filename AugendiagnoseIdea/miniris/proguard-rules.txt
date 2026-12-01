@@ -1,0 +1,4 @@
+# The shared Application calls this factory by name from class_application_settings.
+-keep,allowoptimization class de.jeisfeld.miniris.ApplicationSettings {
+    public static de.jeisfeld.miniris.ApplicationSettings getInstance();
+}

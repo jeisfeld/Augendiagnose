@@ -1,0 +1,4 @@
+# The shared Application calls this factory by name from class_application_settings.
+-keep,allowoptimization class de.eisfeldj.augendiagnose.ApplicationSettings {
+    public static de.eisfeldj.augendiagnose.ApplicationSettings getInstance();
+}
