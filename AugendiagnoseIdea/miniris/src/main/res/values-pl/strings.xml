@@ -5,6 +5,7 @@
     <string name="title_activity_camera">Aparat Miniris</string>
     <string name="title_activity_list_folders_for_display">Galeria Miniris</string>
     <string name="title_activity_organize_new_photos">Przypisz osobę i datę</string>
+    <string name="section_select_photos" />
     <string name="menu_move_to_input_folder">Przypisz do innej osoby</string>
     <string name="message_dialog_confirm_need_file_permission">Aplikacja potrzebuje dostępu do aparatu i pamięci, aby robić i zapisywać zdjęcia. Przyznaj te uprawnienia.</string>
     <string name="message_dialog_confirm_need_camera_permission">Aplikacja potrzebuje dostępu do aparatu i pamięci, aby robić i zapisywać zdjęcia. Przyznaj te uprawnienia.</string>

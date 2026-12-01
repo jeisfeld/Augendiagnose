@@ -116,7 +116,7 @@
 <h3>Pakiety Premium i pomoc</h3>
 <p>Możesz kupić pakiet Premium, aby uzyskać nieograniczony dostęp do wszystkich funkcji aplikacji.</p>
 
-<h3>Pozostałe opcje</h3>
+<p>Dostępne są również następujące opcje.</p>
 <table width="100%" border="1">
     <tr><td width="30%" valign="top">Skontaktuj się z twórcą aplikacji</td>
         <td width="70%" valign="top">Możesz wysłać wiadomość e-mail z sugestią lub opisem problemu.</td></tr>
@@ -125,6 +125,7 @@
 </table>
 ]]>
     </string>
+    <string name="html_organize_photos" formatted="false" />
     <string name="html_display_photos" formatted="false">
 <![CDATA[
 <h2>Wyświetlanie zdjęć</h2>
