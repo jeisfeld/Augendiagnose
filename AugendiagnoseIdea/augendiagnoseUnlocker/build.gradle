@@ -22,6 +22,7 @@ android {
             }
         }
         release {
+            ndk.debugSymbolLevel = 'SYMBOL_TABLE'
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.txt'
         }
